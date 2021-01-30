@@ -22,5 +22,7 @@ So in this program, the input file is opened and read line by line until an empt
 
 **OUTPUT:** In an output we can see the word counts appeared in a run output window.
 
+Video Link : https://youtu.be/FmLdwCAgZOI (Sorry for 5 mins video, it was my first time to record like this, I will try to improve )
+
 **CONCLUSION:**
 So I have learned about while and for loops as well as reading from a file and writing into the file. Dictionaries are very interesting and useful, need to learn more about them.
