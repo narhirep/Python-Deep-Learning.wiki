@@ -21,3 +21,6 @@ So in this program, the input file is opened and read line by line until an empt
 ![](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP2/screenshots/ICP2_3.png)
 
 OUTPUT: In an output we can see the word counts appeared in a run output window.
+
+CONCLUSION:
+So I have learned about while and for loops as well as reading from a file and writing into the file. Dictionaries are very interesting and useful, need to learn more about them.
