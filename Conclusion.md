@@ -1,1 +1,0 @@
-So I have learned about while and for loops as well as reading from a file and writing into the file. Dictionaries are very interesting and useful, need to learn more about them.
