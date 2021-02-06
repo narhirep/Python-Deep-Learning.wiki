@@ -7,7 +7,7 @@ This assignment involves writing a code by making use of class and inheritance c
 To get to know about object oriented concepts, classes, inheritance, Web scraping and Numpy inbuilt functions.
 
 **Implementation:**
-**Question 1. **
+**Question 1.**
 Create a class Employee and then do the following
 * Create a data member to count the number of Employees
 * Create a constructor to initialize name, family, salary, department
