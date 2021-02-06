@@ -25,8 +25,10 @@ Below is the code for implementing question 1 where I have created a data member
 
 ![Output](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP3/screenshots/ICP3_1%20Output.png)
 
-**Question 2. **
+**Question 2.**
+
 Web scraping
+
 Write a simple program that parse a Wiki page mentioned below and follow the instructions:https://en.wikipedia.org/wiki/Deep_learning
 * Print out the title of the page
 * Find all the links in the page (‘a’ tag)
@@ -42,7 +44,9 @@ So as per question I have parsed the wiki page https://en.wikipedia.org/wiki/Dee
 ![Output](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP3/screenshots/ICP3_2_Output.png)
 
 **Question 3.**
+
 Numpy
+
 Using NumPy create random vector of size 20 having only float in the range 1-20.
 Then reshape the array to 4 by 5.
 Then replace the max in each row by 0(axis=1)
