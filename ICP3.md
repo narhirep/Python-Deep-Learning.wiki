@@ -56,6 +56,7 @@ After that for each row maximum number is replaced by 0.
 ![Code and Output](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP3/screenshots/ICP3_3_Code%20and%20Output.png)
 
 **Video Link:**
+[Video Link](https://youtu.be/la2O2IxBwOk)
 
 **Conclusion:**
 So in this ICP i have learned about object oriented concepts, classes, inheritance, Web scraping and Numpy inbuilt functions.
