@@ -1,6 +1,6 @@
 Welcome to In Class Programming 3 Python:
 
-**Description: **
+**Description:**
 This assignment involves writing a code by making use of class and inheritance concept. Also we are going to use web-scraping concept to get the content from wiki. We will use Numpy python built-in functions for array operations.
 
 **Objective:**
