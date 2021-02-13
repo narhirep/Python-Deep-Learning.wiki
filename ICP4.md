@@ -23,3 +23,7 @@ To implement this imported required sklearn modules and then took 'type' column 
 So by using linear kernel we got the same thing for SVM model but with more accuracy compare to Naïve Bayes. In SVM all features are related to each other, whereas in Naïve Bayes features are independent to each other that is why we get more accuracy for SVM model.
 
 ![Code and Output](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP4/screenshots/ICP4_3.png)
+
+**Video: **
+
+**Conclusion:** In this ICP I have learned about machine learning classification algorithms, also use of scikit library which makes performing pretty easy as it saves more lines of code. 
