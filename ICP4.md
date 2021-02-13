@@ -24,6 +24,6 @@ So by using linear kernel we got the same thing for SVM model but with more accu
 
 ![Code and Output](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP4/screenshots/ICP4_3.png)
 
-**Video:**
+**Video:** [ICP4 Link](https://youtu.be/1XgzDRVLh6o)
 
 **Conclusion:** In this ICP I have learned about machine learning classification algorithms, also use of scikit library which makes performing pretty easy as it saves more lines of code. 
