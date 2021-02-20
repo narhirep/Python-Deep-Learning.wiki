@@ -8,29 +8,28 @@
 
 Below are the questions for ICP5.
 
-[Questions](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP5/screenshot/Questions.png)
-
+![Questions](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP5/screenshot/Questions.png)
 For question 1 we are deleting all the outlier data for the GarageArea field by plotting scatter plot between GaurageArea field and SalePrice.
 
-[code](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP5/screenshot/ICP5_1_code.png)
+![Code](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP5/screenshot/ICP5_1_code.png)
 
 With outliers:
 
-[1](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP5/screenshot/ICP5_1.png)
+![q1](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP5/screenshot/ICP5_1.png)
 
 Without outliers:
 
-[2](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP5/screenshot/ICP5_1_2.png)
+![q11](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP5/screenshot/ICP5_1_2.png)
 
 For question 2 We are creating multiple regression model for the “Restaurant Revenue Prediction” dataset. And we are gonna evaluate this model using R2 and RMSE score.
 
-[q2](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP5/screenshot/ICP5_2.png)
+![q2](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP5/screenshot/ICP5_2.png)
 
 For question 3 we need to find top 5 most correlated features to the 'revenue' and then build a model on top of those 5 features. Then we need to evaluate this model using RMSE and R2 score and then compare the result with the RMSE and R2 we achieved in question 2.
 
-[q3](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP5/screenshot/ICP5_3_op.png)
+![q3](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP5/screenshot/ICP5_3_op.png)
 
-https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP5/screenshot/ICP5_3.png
+![3](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP5/screenshot/ICP5_3.png)
 
 **Video Link:** [ICP5](https://youtu.be/n-thZjMoGtU)
 
