@@ -33,5 +33,5 @@ For question 3 we need to find top 5 most correlated features to the 'revenue' a
 
 **Video Link:** [ICP5](https://youtu.be/n-thZjMoGtU)
 
-**Conclusion: **In this ICP I have learned about various regression techniques like Linear Regression and Multiple Regression. I also learnt about plotting a graph using matplotlib.pyplot, which was new and interesting stuff for me.
+**Conclusion:** In this ICP I have learned about various regression techniques like Linear Regression and Multiple Regression. I also learnt about plotting a graph using matplotlib.pyplot, which was new and interesting stuff for me.
 
