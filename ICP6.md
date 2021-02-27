@@ -4,7 +4,7 @@
 
 **Objective:** To solve the given problems with the help of KMeans clustering algorithm, then to standardize the data and to convert the high dimensionality to low dimensionality by using PCA.
 
-**Implementation: **
+**Implementation:**
 
 Below are the questions for ICP6.
 
@@ -37,6 +37,6 @@ Here is the elbow graph for question 3.
 
 ![](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP6/screenshot/ICP6_3_Out1.png)
 
-Video Link: [ICP6](https://youtu.be/sda918pKnwg)
+**Video Link:** [ICP6](https://youtu.be/sda918pKnwg)
 
-Conclusion: In ICP6 assignment I learnt about KMeans clustering algorithm, data normalization and how to convert the high dimensionality to low dimensionality by using PCA.
+**Conclusion:** In ICP6 assignment I learnt about KMeans clustering algorithm, data normalization and how to convert the high dimensionality to low dimensionality by using PCA.
