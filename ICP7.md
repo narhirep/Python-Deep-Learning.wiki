@@ -12,7 +12,7 @@
     **c. Set tfidf vectorizer argument to use stop_words='english' and see how accuracy changes.**
 
 **CODE:**
-[code](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP7/screenshots/task1.png)
+![https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP7/screenshots/task1.png](1)
 **OUTPUT:**
 [1](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP7/screenshots/op1.png)
 
