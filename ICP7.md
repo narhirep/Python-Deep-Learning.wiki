@@ -80,7 +80,7 @@ An N-gram is a contiguous sequence of n items from a given sample of text or spe
 **OUTPUT:**
 ![](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP7/screenshots/op7.png)
 
-**Video:**
+**Video:** [ICP7](https://youtu.be/ArwdCebCxkY)
 
 **Conclusion:** In this ICP I have learnt about Natural Language Processing and Natural Language ToolKit python module. I have also learnt to implement basic NLP techniques like unigram, bigram, trigram, tokenization, pos tagging, lemmatization, normalization, entity extraction, language model. 
 
