@@ -20,7 +20,7 @@
 **•Tokenization**
 **•POS**
 **•Stemming**
-**•Lemmatization **
+**•Lemmatization**
 **•Trigram**
 **•Named Entity Recognition**
 
@@ -55,7 +55,7 @@ Stemming is the process for reducing injected words to their stem, base root for
 **OUTPUT:**
 ![](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP7/screenshots/op4.png)
 
-**•Lemmatization **
+**•Lemmatization**
 
 Lemmatization  process  involves  first determining  the part of speech of a word and applying  different  normalization  rules for each part of speech.
 
