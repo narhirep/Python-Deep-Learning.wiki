@@ -32,7 +32,7 @@ Tokenization is the process of breaking a stream of text up into words, phrases,
 Below is the code for Tokenization where I have imported BeautifulSoup library for doing Http request to a URL: 
 "https://en.wikipedia.org/wiki/Google" and doing HTML parsing.
 
-[2](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP7/screenshots/task2.png)
+![](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP7/screenshots/task2.png)
 
 **OUTPUT:**
 [2](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP7/screenshots/op2.png)
