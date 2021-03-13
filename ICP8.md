@@ -37,8 +37,8 @@ Output:
 
 ![](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP8/screenshot/q3o.png)
 
-**Video:**
+**Video:** [ICP8](https://youtu.be/Mj7ckNEFlpc)
 
-**Conclusion:** So we have learnt about Deep Learning using Keara and tensorflow in the fields of vision and Natural Language Processing. Also we predicted diabetes diesese.
+**Conclusion:** So we have learnt about Deep Learning using Keras and tensorflow in the fields of vision and Natural Language Processing. Also we predicted diabetes diesese.
 
 Hardest part was to install Keras and tensorflow on MAC M1 chip, it took long time but still it did not work so finally I ran my code on google colab.
