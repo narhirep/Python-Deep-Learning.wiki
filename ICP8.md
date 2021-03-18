@@ -1,4 +1,4 @@
-**Welcome to the In Class Programming 7:**
+**Welcome to the In Class Programming 8:**
 
 **Description:** In this ICP we will be having introduction to Deep Learning programming using Keras. As well we are gonna learn some of the applications of Deep Learning in the fields of vision and natural language processing.
 
