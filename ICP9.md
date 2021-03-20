@@ -39,6 +39,6 @@
 **OUTPUT:**
 ![](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP9/screenshot/q4o.png)
 
-**Video: **
+**Video:** [ICP9](https://youtu.be/20VJRXqDDy0)
 
 **Conclusion:** In this ICP we have learnt Neural Network, Back-propagation, Activation Function, Linear Regression, Cost/Loss Functions, Gradient Descent (Optimization Algorithm) and Learning Rate.
