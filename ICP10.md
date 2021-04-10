@@ -56,6 +56,6 @@
 
 ![](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP10/screenshot/B2O.png)
 
-**Video:** 
+**Video:** [ICP10](https://youtu.be/5KhtQ5RukV0)
 
 **Conclusion:** In this ICP we have learnt Artificial Neural Network and Recurrent Neural Network.
