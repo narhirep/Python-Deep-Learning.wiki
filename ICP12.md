@@ -28,6 +28,6 @@ CODE:
 OUTPUT:
 ![](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP12/screenshot/c2o.png)
 
-Video: 
+Video: [ICP12](https://youtu.be/eUQGHxYv7dw)
 
 Conclusion: In these in class programming, I have learnt about the Recurrent Neural Network(RNN) and how the weights update process takes place using the back propagation through time.
