@@ -31,6 +31,6 @@ OUTPUT:
 ![](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP13/screenshots/8.png)
 ![](https://github.com/narhirep/Python-Deep-Learning/blob/main/ICP13/screenshots/9.png)
 
-Video: 
+Video: [ICP13](https://youtu.be/81TS01SbdX0)
 
 Conclusion: In this ICP, I learnt about the AutoEncoder as well as its components Encoder and Decoder. Also, the AutoEncoder has a wide variety of applications, such as de-noising an image to improve transparency, and dimensionality reduction, which encodes an image so that it takes up less memory and can be reconstructed using the encoded representation.
